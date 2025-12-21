@@ -1,2 +1,2 @@
-Line 1: Original content
+Line 1: Modified by branch A
 Line 2: Common line
